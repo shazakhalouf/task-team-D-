@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  padding: 2.5rem 3rem;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  min-width: 400px;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  opacity: 0.9;
+}
+
+.clock {
+  font-size: 5rem;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  background: #0f0f1a;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  margin-bottom: 2rem;
+  box-shadow: inset 0 0 15px #00000066, 0 10px 10px rgba(0, 0, 0, 0.3);
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc80;
+  border: 1px solid #3a3a5c;
+}
+
+.alarm-section {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+input {
+  padding: 0.8rem 1rem;
+  font-size: 1.2rem;
+  width: 150px;
+  text-align: center;
+  border: none;
+  border-radius: 40px;
+  background: #2a2a40;
+  color: white;
+  border: 1px solid #5a5a8a;
+  outline: none;
+  margin-right: 10px;
+}
+
+input:focus {
+  border-color: #00ffcc;
+  box-shadow: 0 0 10px #00ffcc55;
+}
+
+button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 40px;
+  background: #3a3a6a;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid #6a6aaa;
+  margin: 0 5px;
+}
+
+button:hover {
+  background: #5a5a9a;
+  transform: scale(1.02);
+}
+
+.status {
+  margin: 1.5rem 0 1rem;
+  font-size: 1.2rem;
+  color: #aaa;
+  min-height: 2rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#stopAlarmBtn {
+  background: #aa3a3a;
+  border-color: #cc6a6a;
+}
+
+#stopAlarmBtn:hover {
+  background: #cc5a5a;
+}
+
+#snoozeBtn {
+  background: #3a7a5a;
+  border-color: #6aaa8a;
+}
+
+#snoozeBtn:hover {
+  background: #5a9a7a;
+}

@@ -1,0 +1,39 @@
+.tab {
+  overflow: hidden;
+  border: 1px solid #ccc;
+  background-color: #f1f1f1;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tab button {
+  background-color: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+  min-width: 100px;
+}
+
+.tab button:hover {
+  background-color: #ddd;
+}
+
+.tab button.active {
+  background-color: #ccc;
+}
+
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  border: 2px solid #686666;
+  border-top: none;
+  width: 300px;
+}
+
+.tabcontent.active-content {
+  display: block;
+  background-color: #ddd;
+}

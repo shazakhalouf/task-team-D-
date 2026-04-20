@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ساعة رقمية مع منبه وغفوة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ساعة رقمية</h1>
+    
+    <div id="clockDisplay" class="clock">00:00:00</div>
+    
+    <div class="alarm-section">
+      <label for="alarmTimeInput">اضبط المنبه (HH:MM):</label>
+      <input type="text" id="alarmTimeInput" placeholder="مثال: 15:30" maxlength="5">
+      <button id="setAlarmBtn">ضبط المنبه</button>
+    </div>
+    
+    <div id="alarmStatus" class="status">لم يتم ضبط منبه</div>
+    
+    <div class="controls">
+      <button id="stopAlarmBtn" class="hidden"> إيقاف</button>
+      <button id="snoozeBtn" class="hidden">غفوة (دقيقتين)</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  background: #111;
+  color: #fff;
+  font-family: sans-serif;
+}
+.star-container {
+  direction: ltr;
+  display: flex;
+}
+.star {
+  font-size: 60px;
+  cursor: pointer;
+  color: #444;
+  position: relative;
+  user-select: none;
+}
+
+.star.on {
+  color: gold;
+}
+
+.star.half::after {
+  content: "★";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  color: gold;
+  clip-path: inset(0 50% 0 0);
+}
